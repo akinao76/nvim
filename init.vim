@@ -93,6 +93,12 @@ nnoremap <silent><F2>
 	\:set winfixheight<CR><bar>
 	\:set nonu<CR><bar>
 	\iLS_COLORS=$LS_COLORS:'di=1;33:ln=36'<CR>
+" 세로 분할 시 새 창을 오른쪽에 생성
+set splitright
+
+" 가로 분할 시 새 창을 아래에 생성
+set splitbelow
+
 " ------------------------------------
 " 터미널 모드 
 " ------------------------------------

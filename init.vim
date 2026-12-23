@@ -289,6 +289,12 @@ let g:airline#extensions#tabline#formatter = 'unique_tail'
 let g:airline#extensions#tabline#enabled = 1
 " 항상 tabline 을 표시
 let g:airline#extensions#tabline#show_tabs = 1
+
+"let g:loaded_node_provider = 0
+"let g:loaded_perl_provider = 0
+"let g:loaded_ruby_provider = 0
+"let g:loaded_python3_provider = 0
+"let g:airline#extensions#hunks#enabled = 0
 " ------------------------------------
 " NERDTree 설정
 " ------------------------------------
